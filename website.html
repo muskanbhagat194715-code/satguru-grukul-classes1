@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        .move-text {
+    display: inline-block;
+    white-space: nowrap;
+    animation: slide 8s linear infinite;
+}
+
+@keyframes slide {
+    from {
+        transform: translateX(-100%);
+    }
+
+    to {
+        transform: translateX(100vw);
+    }
+}
+
+.btn:hover{
+    color: blueviolet;
+    background-color: rgb(91, 192, 91);
+}
+
+    </style>
+</head>
+<body>
+   
+    <header class="bg-blue-700 m-2 p-7 rounded-2xl text-3xl text-left font-bold text-center">
+        <h1 class="text-amber-50" >SATGRU GRUKUL CLASSES </h1><br>
+        <nav class="flex justify-between "><br>
+            <a href="website.html"> Home</a>
+       <a href="stream.html">Stream</a>
+            <a href="">Courses</a>
+            <a href="">PYQ</a>
+            <a href="">About us</a>
+            <a href="">Setting</a>
+            <a href="">Contect</a>
+        
+            </nav>
+    </header>
+    <div class="bg-blue-700 m-2 p-7 rounded-2xl">
+        <h1 class="move-text text-3xl font-bold text-amber-50">Welcome TO SATGRU GRUKUL CLASSES</h1>
+        <p class="text-center text-white m-5 text-3xl">Science Comerec Arts</p>
+        <p class="text-center text-white text-3xl">Chapter-wise topic wise year-wais Full mock english & hindi</p>
+    </div>
+    <div class="flex">
+ <div class="p-5 h-100 w-100 bg-amber-600 rounded-2xl m-5 border-5 border-black">
+    <h1 class=" text-3xl  font-bold text-center  text-white"> About  Our Institud</h1>
+    <p class="text-align font-mono p-7  ">Satguru Gurukul Classes is dedicated to providing quality education to students from Class 1 to 10. We focus on building strong academic foundations through experienced teachers, personalized attention, regular tests, and interactive learning. Our goal is to develop students' knowledge, confidence, creativity, and skills for a bright and successful future.</p>
+</p>
+</div>
+<div class=" w-100 h-100  border-5 border-black  rounded-2xl bg-fuchsia-600 p-5 m-5 ">
+    <h1 class="text-5xl  m-5 font-bold text-center"> OUR Courses</h1>
+    <p class="text-2xl  m-5  font-bolda text-3xl">📘 Class 1–5</p>
+    <p class="text-2xl  m-5 font-bolda text-3xl">📗 Class 6–8</p>
+    <p class="text-2xl   m-5 font-bolda text-3xl">📕 Class 9–10</p>
+    <p class="text-2xl  m-5  font-bolda text-3xl">📕 Class 11–12</p>
+    <p class="text-2xl    m-5 font-bolda text-3xl">💻 Online Classes</p>
+</div>
+<div class=" w-100 h-100  border-5 border-black  rounded-2xl bg-pink-600 p-5 m-5">
+    <h1 class="text-5xl  m-5 font-bold text-center">Our Gallery</h1>
+    <button class="btn border-5 rounded-2xl font-bold bg-amber-100  mt-50 h-10 w-87 pt-2 pb-8 "> <a href="gallery.html">Play Now</a></button>
+   
+</div>
+</div>
+
+</body>
+</html>
